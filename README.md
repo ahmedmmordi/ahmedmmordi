@@ -1,39 +1,38 @@
 
 <h1 align="center">Hi, I'm Ahmed Mordi 👨‍💻</h1>
 
-<h3 align="center">Someone who engineers solutions, not just code. Striving to be a T-shaped engineer.</h3>
+<h3 align="center">Software engineer with deep backend skills, mainly in Java, Spring Boot and PostgreSQL</h3>
 
-<p align="center">
-    📫 How to reach me: 
-    <strong>
-        <a href="mailto:ahmed.m.hamada2003@gmail.com">Gmail</a>
-    </strong>
-</p>
+<p align="center">See my <a href="https://gist.github.com/ahmedmmordi/2e36cd7833d7a4c1d2753a7e3350b349">Open Source Contributions</a></p>
 
 <h3 align="center">Connect with me:</h3>
 
 <div align="center">
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/ahmedmordi74/)
-[![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/users/1120457299417374870)
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:ahmed.m.hamada2003@gmail.com)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/ahmedmmordi/)
+[![LeetCode](https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/52/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-shadow-tal-revivo.png)](https://leetcode.com/u/ahmedmmordi/)
 [![Codeforces](https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/52/external-codeforces-programming-competitions-and-contests-programming-community-logo-shadow-tal-revivo.png)](https://codeforces.com/profile/ahmedMordi)
+<a href="https://atcoder.jp/users/ahmedmmordi"><img src="https://img.atcoder.jp/assets/atcoder.png" alt="AtCoder" width="52" height="52"></a>
 
 </div>
 
-<h3 align="center">Languages and Tools:</h3>
+<h3 align="center">Languages & Tools:</h3>
 
 <div align="center">
 
 [![Java](https://skillicons.dev/icons?i=java)](https://www.oracle.com/java/)
-[![Python](https://skillicons.dev/icons?i=py)](https://www.python.org/)
-[![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
 [![Spring](https://skillicons.dev/icons?i=spring)](https://spring.io/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 [![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
-[![Postman](https://skillicons.dev/icons?i=postman)](https://www.postman.com/)
+[![C](https://skillicons.dev/icons?i=c)](https://www.c-language.org/)
+[![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
 [![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
+[![Kubernetes](https://skillicons.dev/icons?i=kubernetes)](https://kubernetes.io/)
+[![Kafka](https://skillicons.dev/icons?i=kafka)](https://kafka.apache.org/)
+[![Redis](https://skillicons.dev/icons?i=redis)](https://redis.io/)
+[![Prometheus](https://skillicons.dev/icons?i=prometheus)](https://prometheus.io/)
+[![Grafana](https://skillicons.dev/icons?i=grafana)](https://grafana.com/)
 [![Linux](https://skillicons.dev/icons?i=linux)](https://www.kernel.org/)
 
 </div>
