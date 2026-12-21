@@ -2,7 +2,7 @@
 
 <h3 align="center">Software engineer with deep backend skills, mainly in Java, Spring Boot and PostgreSQL</h3>
 
-<p align="center">See my <a href="https://gist.github.com/ahmedmmordi/2e36cd7833d7a4c1d2753a7e3350b349">Open Source Contributions</a></p>
+<p align="center">See my <a href="https://drive.google.com/file/d/1-2ria-lwn-vq7NzC6hdq5h7Zw-6Vg1Zi/view">CV</a> · <a href="https://gist.github.com/ahmedmmordi/2e36cd7833d7a4c1d2753a7e3350b349">Open Source Contributions</a></p>
 
 <h3 align="center">Connect with me:</h3>
 
